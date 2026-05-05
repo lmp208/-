@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f5f5;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* ШАПКА */
+.header {
+    height: 35px;
+    background: #D7D4D4;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 70px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu a {
+    margin: 0 15px;
+    padding: 100px;
+    text-decoration: none;
+    color: #ad8959;
+}
+
+.phone {
+    font-weight: bold;
+}
+
+/* ВЕРХНИЕ КАРТОЧКИ */
+.top-cards {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px auto;
+}
+
+.card-small {
+    background: #d9b382;
+    padding: 10px;
+    border-radius: 10px;
+    width: 30%;
+    text-align: center;
+}
+
+.card-small img {
+    width: 90%;
+    border-radius: 10px;
+}
+
+.p-button {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.p-button p {
+    margin: 0;
+    padding: 12px 18px;
+    color: #2B2A29;
+    border-radius: 12px;
+    font-size: 34px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* эффект при наведении */
+.p-button p:hover {
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+.title {
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+/* ОБЩИЙ БЛОК */
+.project {
+    width: 90%;
+    display: flex;
+    gap: 10px;
+    background: #d9b382;
+    padding: 25px;
+    border-radius: 20px;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+
+/* ЛЕВАЯ */
+.left {
+    width: 45%;
+    padding-left: 10px;
+}
+
+.img-top {
+    width: 85%;
+    border-radius: 15px;
+}
+
+.text-bottom {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* ПРАВАЯ */
+.right {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ВЕРХ СПРАВА */
+.right-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.right-top p {
+    width: 70%;
+    font-size: 14px;
+}
+
+/* КРУЖОК */
+.circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: #f2e3c6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.circle img {
+    width: 60%;
+}
+
+/* НИЗ СПРАВА */
+.right-bottom {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.right-bottom img {
+    width: 70%;
+    border-radius: 15px;
+}
+
+.right-bottom p {
+    width: 40%;
+    font-size: 14px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
